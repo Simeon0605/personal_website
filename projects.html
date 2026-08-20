@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav class="top-nav">
+        <a class="brand" href="index.html">Simeon</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <div class="clock" id="live-clock" aria-live="polite"></div>
+        </div>
+      </nav>
+
+    <main class="page">
+      <section class="card">
+        <h1>Projects</h1>
+        <p>Here are some of my projects.</p>
+      </section>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <h2>spotify display</h2>
+          <p>I designed a Spotify display using FreeCAD and the Arduino IDE. It is a small 3D-printed box with a display and three buttons for skip, pause, and back.</p>
+          <div class="image-square-wrapper">
+            <img src="https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png" alt="Spotify logo">
+          </div>
+        </article>
+
+        <article class="project-card">
+          <h2>Macropad</h2>
+          <p>I built a compact 6x6 macropad to quickly open programs on my PC. I 3D-printed the case, designed the PCB in KiCad, and programmed it in the Arduino IDE.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Simeon Feil · All rights reserved.</p>
+    </footer>
+
+    <script src="JavaScript.js"></script>
+  </body>
+</html>
