@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
+    <title>Simeon · Projects</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
@@ -11,7 +11,7 @@
         <a class="brand" href="index.html">Simeon</a>
         <div class="nav-links">
           <a href="index.html">Home</a>
-          <a href="projects.html">Projects</a>
+          <a href="projects.html" aria-current="page">Projects</a>
           <a href="contact.html">Contact</a>
         </div>
         <div class="nav-actions">
@@ -22,21 +22,75 @@
     <main class="page">
       <section class="card">
         <h1>Projects</h1>
-        <p>Here are some of my projects.</p>
+        <p>Here are some of my projects. You can find more on my <a class="project-link" href="https://github.com/Simeon0605" target="_blank" rel="noreferrer">GitHub</a>.</p>
       </section>
 
       <div class="project-grid">
         <article class="project-card">
-          <h2>spotify display</h2>
-          <p>I designed a Spotify display using FreeCAD and the Arduino IDE. It is a small 3D-printed box with a display and three buttons for skip, pause, and back.</p>
-          <div class="image-square-wrapper">
-            <img src="https://storage.googleapis.com/pr-newsroom-wp/1/2023/05/Spotify_Primary_Logo_RGB_Green.png" alt="Spotify logo">
+          <div class="project-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="12" x2="10" y2="12"/><line x1="8" y1="10" x2="8" y2="14"/><line x1="15" y1="11" x2="15.01" y2="11"/><line x1="18" y1="13" x2="18.01" y2="13"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></svg>
+          </div>
+          <h2>Medieval RPG</h2>
+          <p>My current main project: I'm developing a medieval RPG in Unreal Engine. Still early in development, but it's the biggest and most ambitious thing I've built so far.</p>
+          <div class="project-tags">
+            <span class="project-tag">Unreal Engine</span>
+            <span class="project-tag">In development</span>
           </div>
         </article>
 
         <article class="project-card">
+          <div class="project-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h2>PyBattle</h2>
+          <p>A web app for practicing Python algorithms with a solo training mode and 1v1 live battles. 25 LeetCode-style problems are checked server-side against hidden test cases, and in a duel both players get the same problem — whoever passes all tests first wins the ELO points.</p>
+          <div class="project-tags">
+            <span class="project-tag">Next.js</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">PostgreSQL</span>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://py-clach.vercel.app" target="_blank" rel="noreferrer">Live demo</a>
+            <a class="project-link" href="https://github.com/Simeon0605/PyBattle" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+          </div>
+          <h2>Dev Board V1</h2>
+          <p>I'm designing my own dev board: relatively small, with lots of pins and an antenna. The board is still a work in progress.</p>
+          <div class="project-tags">
+            <span class="project-tag">KiCad</span>
+            <span class="project-tag">PCB</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </div>
+          <h2>Spotify Display</h2>
+          <p>I designed a Spotify display using FreeCAD and the Arduino IDE. It is a small 3D-printed box with a display and three buttons for skip, pause, and back.</p>
+          <div class="project-tags">
+            <span class="project-tag">FreeCAD</span>
+            <span class="project-tag">Arduino</span>
+            <span class="project-tag">3D printing</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><line x1="6" y1="10" x2="6" y2="10"/><line x1="10" y1="10" x2="10" y2="10"/><line x1="14" y1="10" x2="14" y2="10"/><line x1="18" y1="10" x2="18" y2="10"/><line x1="7" y1="14" x2="17" y2="14"/></svg>
+          </div>
           <h2>Macropad</h2>
           <p>I built a compact 6x6 macropad to quickly open programs on my PC. I 3D-printed the case, designed the PCB in KiCad, and programmed it in the Arduino IDE.</p>
+          <div class="project-tags">
+            <span class="project-tag">KiCad</span>
+            <span class="project-tag">Arduino</span>
+            <span class="project-tag">3D printing</span>
+          </div>
         </article>
       </div>
     </main>
